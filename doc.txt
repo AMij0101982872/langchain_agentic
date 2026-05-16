@@ -1,0 +1,5 @@
+GENERER
+sorted_list1 = sorted([6,3,5,4])
+sorted_list2 = sorted([8,1,9])
+EXCUTION DE CE CODE
+[[3, 4, 5, 6], [1, 8, 9]]
